@@ -62,30 +62,15 @@ financial records on its own.
 
 ## Screenshots
 
-<!-- How to add the four images: 1. Start the app with `python -m app.main`.
-     2. Open each screen: Home, Dashboard, Sales, Reports. 3. Take a
-     screenshot of the window (on Windows, press Win+Shift+S, or use the
-     Snipping Tool). 4. Save it in the `docs/screenshots/` folder of the
-     `hesabix-gen` repository (https://github.com/shany8102/hesabix-gen) as
-     `home.png`, `dashboard.png`, `sales.png`, or `reports.png`. Use the same
-     name as the screen, in lower case. -->
-
 | Home | Dashboard |
 | --- | --- |
-| ![Home screen](docs/screenshots/home.png) | ![Dashboard screen](docs/screenshots/dashboard.png) |
+| ![Home screen](docs/screenshots/4.png) | ![Dashboard screen](docs/screenshots/1.png) |
 | **Home** — summary, quick actions, and activity. | **Dashboard** — key numbers, trends, and alerts. |
 
-| Sales | Reports |
+| Products | Reports |
 | --- | --- |
-| ![Sales screen](docs/screenshots/sales.png) | ![Reports screen](docs/screenshots/reports.png) |
-| **Sales** — invoices, discounts, tax, and payments. | **Reports** — balance sheet, income statement, and more. |
-
-**How to add these images:** Start the app with `python -m app.main`. Open
-Home, Dashboard, Sales, and Reports. Take a screenshot of each window (on
-Windows, press `Win+Shift+S` or use the Snipping Tool). Save them in the
-`docs/screenshots/` folder of the `hesabix-gen` repository
-(<https://github.com/shany8102/hesabix-gen>) as `home.png`, `dashboard.png`,
-`sales.png`, and `reports.png`. The names must match in lower case.
+| ![Products screen](docs/screenshots/3.png) | ![Reports screen](docs/screenshots/2.png) |
+| **Products** — items, prices, stock, and categories. | **Reports** — balance sheet, income statement, and more. |
 
 ---
 
